@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "orelstreet:block/wurster",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "orelstreet:block/wurster",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "orelstreet:block/wurster",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "orelstreet:block/wurster",
+      "y": 270
+    }
+  }
+}
