@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="236" viewBox="0 0 1080 236" role="img" aria-label="Orel Street">
+ <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5CE5BA" opacity=".13"/></pattern></defs>
+ <rect width="1080" height="236" rx="18" fill="#101620"/>
+ <path fill="url(#grid)" d="M640 0H1060Q1080 0 1080 20V216Q1080 236 1060 236H570Z"/>
+ <g font-family="DejaVu Sans,Arial,sans-serif" fill="#5CE5BA">
+ <text x="54" y="58" font-size="17" letter-spacing="3" font-weight="bold">STREET FOOD</text>
+ <text x="50" y="137" fill="#FAFCFF" font-size="64" font-weight="bold" letter-spacing="-2">Orel Street</text>
+ <text x="54" y="192" fill="#BBC8D7" font-size="18" letter-spacing="2">MINECRAFT 1.21.1   /   NEOFORGE   /   JAVA 21</text>
+ </g>
+ <g transform="translate(837 44) scale(1.1)" fill="none" stroke="#5CE5BA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"><path d="M12 52L24 15H110L122 52ZM20 55V117H115V55M12 117H124M42 117V78H68V117M85 78H99M50 16L45 50M84 16L89 50"/></g>
+</svg>
